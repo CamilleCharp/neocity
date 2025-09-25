@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The web site of red-noises</title>
+    <link rel="icon" href="./assets/images/favicon.jpg" type="image/x-icon">
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+      <div class="container">
+        <header>
+            <span class="update">Latest update: Still working on the website</span>
+        </header>
+
+        <div class="wrapper">
+            <section id="left-bar">
+                <div>
+                    <img class="gif" src="./assets/images/lain-serial-experiments-lain.gif" alt="A gif of Lain from Serial Experiments Lain, looking at the camera. Credit unknown (found on Tenor)" />
+                </div>
+
+                <hr />
+
+                <h1>Menu</h1>
+                <nav>
+                    <ul>
+                        <li>
+                            <input type="checkbox" id="personal-toggle" />
+                            <label for="personal-toggle">Personal</label>
+                            <ul>
+                                <li><a href="#">About me</a></li>
+                                <li><a href="#">Journal</a></li>
+                                <li><a href="#">Media logs</a></li>
+                                <li><a href="#">Languages journey</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <input type="checkbox" id="reviews-toggle" />
+                            <label for="reviews-toggle">Reviews</label>
+                            <ul>
+                                <li><a href="#">Book reviews</a></li>
+                                <li><a href="#">Anime reviews</a></li>
+                                <li><a href="#">Game reviews</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </section>
+            <main>
+                <img src="./assets/images/banner.gif" alt="A gif of a girl reading at her desk in a retro setup, through the window we can see a city by night under the rain, all in pixel art. Art by PixelJeff" class="banner-gif">
+
+                <div class="wrapper-main">
+                    <article id="this-blog">
+                        <p>Welcome traveller ! Spend some time on my little corner of the internet if you so wish !</p>
+                        <p>I am Harleen, a 30-something nerd from Belgium. I go by she/they and ramble about my latest obsessions !</p>
+                        <p>I hope you'll find something that resonate with you, be it a personal story or a piece of media, in all the mess I plan on having here ! In any way, thanks for taking the time to visit this place !</p>
+
+                        <p>- Harleen</p>
+                        <br />
+                        <p>Side note: At the moment the site is not easily viewable from a mobile device, it is made with a resolution of about 1440x900px in mind</p>
+                    </article>
+                </div>
+            </main>
+            <section id="right-bar">
+                <article>
+                    <h1>Currently reading</h1>
+                    <ul class="reading-list">
+                        <!-- Content dfined in infos.json -->
+                    </ul>
+                </article>
+
+                <article>
+                    <h1>Currently watching</h1>
+                    <ul class="watching-list">
+                        <!-- Content defined in infos.json -->
+                    </ul>
+                </article>
+
+                <article>
+                    <h1>Currently playing</h1>
+                    <ul class="playing-list">
+                        <!-- Content defined in infos.json -->
+                    </ul>
+                </article>
+
+                <article>
+                    <h1>Latest reviews</h1>
+                    <ul class="latest-reviews" id="latest-reviews-list">
+                        <!-- Content available through articles/index.json -->
+                    </ul>
+            </section>
+        </div>
+
+    </div>
+
+    <script src="./aggregator.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
